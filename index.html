@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For my love</title>
+<meta name="claude:search" content="A flower-filled love letter page. Tap the button to make petals fall. Soft garden design with a heartfelt message.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);--bg:#fde4ec;--card:#fffafc;--ink:#4a1735;--rose:#c2185b;--leaf:#3f6b4a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2a0f22;--card:#3b1830;--ink:#ffe6f0;--rose:#ff8fba;--leaf:#9fcea8;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#2a0f22;--card:#3b1830;--ink:#ffe6f0;--rose:#ff8fba;--leaf:#9fcea8;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 Lora,serif;text-align:center;overflow-x:hidden}
+main{max-width:34rem;margin:auto;padding:24px 16px}
+h1{font:400 clamp(3.5rem,17vw,6rem)/1.1 "Great Vibes",cursive;color:var(--rose);margin:.2em 0}
+.g{font-size:2rem;letter-spacing:.2em}
+section{background:var(--card);border:2px solid var(--rose);outline:1px dashed var(--leaf);outline-offset:8px;border-radius:12rem 12rem 24px 24px;padding:72px 24px 32px;margin:28px 8px}
+h2{font:400 2.4rem "Great Vibes",cursive;color:var(--rose);margin:1em 0 0}
+button{font:1.1rem Lora,serif;background:var(--rose);color:var(--card);border:0;border-radius:99px;padding:14px 28px;cursor:pointer}
+.p{position:fixed;top:-40px;pointer-events:none;animation:f 5s linear forwards}
+@keyframes f{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.p{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="g">🌷🌸🌹🌺🌼</div>
+<h1>Ìfẹ́ mi</h1>
+<p><em>My love, this little garden is yours.</em></p>
+<section>
+<p>I love you more than I know how to say. You make ordinary days soft and bright, and my heart is glad that it knows you.</p>
+<h2>What I wish for you</h2>
+<p>🌸 Peace that stays with you<br>🌻 Dreams that come true<br>🌿 Good health and growth<br>🌹 People who treat you gently</p>
+<p>I want the very best for you, with me or without me. My love doesn’t ask you to be anything but happy.</p>
+<h2>Forever cheering for you 💐</h2>
+</section>
+<button id="b">Shower her with flowers</button>
+<p class="g">🌺🌷💗🌷🌺</p>
+</main>
+<script>
+function rain(){for(let i=0;i<30;i++){const s=document.createElement('span');s.className='p';s.textContent=['🌸','🌹','🌺','🌷','💗'][i%5];s.style.left=Math.random()*95+'vw';s.style.fontSize=18+Math.random()*20+'px';s.style.animationDelay=Math.random()*2+'s';document.body.append(s);setTimeout(()=>s.remove(),7500)}}
+document.getElementById('b').onclick=rain;rain();
+</script>
+</body>
+</html>
